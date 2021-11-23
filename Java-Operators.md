@@ -1,4 +1,4 @@
-# Operators
+## Operators
 * An **operator** (like in math) is used to modify a stored value
 	* E.g. consider two **integers** stored in memory, that we want to add. We would first declare the integers, and then use the **+ operator** to perform addition
 		 ```java
