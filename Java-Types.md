@@ -1,4 +1,4 @@
-### Variables and Types
+## Variables and Types
 * A variable (like in math) is used to represent a piece of data
 	* Just as an equation uses a variable *x* to symbolize a number, a program **uses a variable to symbolize a block of the computer's memory**
 	* We declare a variable by writing its **type**, its **name**, and assigning its **value**. E.g.
