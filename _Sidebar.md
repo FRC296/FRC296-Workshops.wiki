@@ -1,5 +1,5 @@
 * [Home Page](https://github.com/FRC296/FRC296-GitHub-Guide/wiki)
-* **Workshop Materials**
+* **Resources**
   * [0. Java introduction](https://github.com/FRC296/FRC296-GitHub-Guide/wiki/Java-Introduction)
   * [2. Variables and Types](https://github.com/FRC296/FRC296-Workshops/wiki/Java-Variables-and-Types)
   * [3. Operators](https://github.com/FRC296/FRC296-Workshops/wiki/Java-Operators)
