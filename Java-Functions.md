@@ -1,4 +1,4 @@
-### Functions
+## Functions
 * Functions are **called** to perform some sort of routine
 	* This routine could be adding two numbers, printing a statement, whatever you'd like!
 * We create functions so that we don't have to rewrite code
