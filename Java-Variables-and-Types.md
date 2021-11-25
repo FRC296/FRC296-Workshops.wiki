@@ -21,5 +21,5 @@
 		float
 		double
 		String
-                true
+        boolean
 		```
